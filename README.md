@@ -1,2 +1,20 @@
-# -week1-ai-assignment
-This repository contains the Week 1 AI Assignment. It includes AI Concepts, a Smart Student Assistant Python project, an API &amp; JSON task using live data, GitHub version control activities, and Prompt Engineering exercises. The project demonstrates basic AI knowledge, Python programming, API integration, JSON handling, and GitHub workflow.
+# Week 1 AI Assignment
+
+## Student Name
+Your Name
+
+## Description
+This repository contains:
+
+- Part 1: AI Concepts Report
+- Part 2: Smart Student Assistant
+- Part 3: API & JSON Task
+- Part 4: GitHub & Open Source
+- Part 5: Prompt Engineering
+
+## Files
+- main.py
+- api_task.py
+- report.pdf
+- prompts.pdf
+- screenshots/
